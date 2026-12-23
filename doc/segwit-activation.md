@@ -101,8 +101,10 @@ well. Raw transactions built and signed by hand are not checked. Tested by
 Testnets and regtest
 --------------------
 
-Testnets 1-5 are unchanged; SegWit stays disabled there until a live testnet
-is chosen. Regtest activates SegWit at block 0, or at `-segwitheight=<n>`.
+Testnet5 (`-chain=testnet5`, port 15933) activates the same soft forks at
+block 500, as a public network for testing the activation before mainnet.
+Testnets 1-4 are unchanged. Regtest activates SegWit at block 0, or at
+`-segwitheight=<n>`.
 
 Not included
 ------------

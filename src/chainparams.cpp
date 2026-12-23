@@ -672,16 +672,18 @@ public:
         consensus.BIP16Height = 16;
         consensus.BIP34Height = 16;
         consensus.BIP34Hash = uint256S("0x0");
-        consensus.BIP65Height = INT_MAX;
-        consensus.BIP66Height = INT_MAX;
-        consensus.CSVHeight = INT_MAX;
-        consensus.SegwitHeight = INT_MAX;
+        // Community test network for the mainnet activation at 465000:
+        // BIP65, BIP66, CSV and SegWit activate together at block 500.
+        consensus.BIP65Height = 500;
+        consensus.BIP66Height = 500;
+        consensus.CSVHeight = 500;
+        consensus.SegwitHeight = 500;
         consensus.CIP01Height = 1;
         consensus.CIP02Height = 50;
         consensus.CIP03Height = 100;
         consensus.CIP04Height = 150;
         consensus.CIP05Height = 1000;
-        consensus.MinBIP9WarningHeight = 46000; // SegWit is not scheduled on this network (SegwitHeight = INT_MAX); unknown version bits warnings start here
+        consensus.MinBIP9WarningHeight = 10500; // segwit activation height + miner confirmation window
         consensus.powLimit = uint256S("00000fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff");
         consensus.nPowTargetTimespanV1 = 14 * 24 * 60 * 60;
         consensus.nPowTargetTimespanV2 = 6 * 60 * 60;

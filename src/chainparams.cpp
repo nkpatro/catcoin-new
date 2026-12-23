@@ -690,7 +690,9 @@ public:
         consensus.nPowTargetSpacing = 10 * 60;
         consensus.nPowTargetSpacingMax = 12 * consensus.nPowTargetSpacing;
         consensus.nLwmaAveragingWindow = 144;
-        consensus.fPowAllowMinDifficultyBlocks = false;
+        // CIP01 would raise block 2 to difficulty 16, out of reach of CPU miners.
+        // Keep this network at minimum difficulty so that anyone can mine it.
+        consensus.fPowAllowMinDifficultyBlocks = true;
         consensus.fPowNoRetargeting = false;
         consensus.nRuleChangeActivationThreshold = 7500; // 75% of 10000
         consensus.nMinerConfirmationWindow = 10000;

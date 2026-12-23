@@ -103,6 +103,7 @@ Testnets and regtest
 
 Testnet5 (`-chain=testnet5`, port 15933) activates the same soft forks at
 block 500, as a public network for testing the activation before mainnet.
+It stays at minimum difficulty, so blocks can be mined on a CPU.
 Testnets 1-4 are unchanged. Regtest activates SegWit at block 0, or at
 `-segwitheight=<n>`.
 

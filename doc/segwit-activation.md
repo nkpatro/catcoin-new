@@ -21,12 +21,6 @@ Why
 These soft forks were never activated on Catcoin mainnet (`SegwitHeight =
 INT_MAX`). Activating them:
 
-- **lets witness transactions be mined.** Until now blocks may not carry
-  witness data, so SegWit transactions wait in mempools until they expire,
-  and coins sent to a SegWit or Taproot address (bech32 `cat1...` or
-  P2SH-wrapped SegWit) cannot be moved by their owner. **Do not send coins to
-  SegWit or Taproot addresses before block 465000.** The wallet's default
-  address type is legacy;
 - **brings the script rules in line with upstream** (CLTV, CSV, strict DER,
   NULLDUMMY);
 - **is a prerequisite for planned post-quantum outputs**, which need witness
